@@ -19,14 +19,11 @@ nav a{color:white;text-decoration:none;font-weight:600;margin-left:22px;font-siz
 .projects h2{font-size:34px;color:#1e3a8a}
 .sub{color:#64748b;margin:10px 0 28px;font-size:15px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;text-align:left}
-
-/* Project Cards - 2px Border, 4 Sides */
 .card{background:white;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07)}
 .card:nth-child(1){border:2px solid #2563eb}
 .card:nth-child(2){border:2px solid #22c55e}
 .card:nth-child(3){border:2px solid #f59e0b}
 .card:nth-child(4){border:2px solid #ec4899}
-
 .card-head{color:white;text-align:center;padding:28px 18px}
 .card-head h3{font-size:26px;margin-bottom:8px}
 .card-head p{font-size:14px}
@@ -42,8 +39,9 @@ nav a{color:white;text-decoration:none;font-weight:600;margin-left:22px;font-siz
 .btn2{background:#0891b2}
 .btn3{background:#f59e0b}
 .code-btn{display:block;text-align:center;background:white;color:#1e3a8a;text-decoration:none;padding:13px;border:1px solid #c7d2fe;border-radius:10px;font-weight:700;margin-top:10px}
-
-/* About Me Box - 2px Purple Border, 4 Sides */
+.backend-box{background:#eff6ff;border:2px solid #2563eb;border-radius:12px;padding:16px;margin:16px 0}
+.backend-box h4{color:#1e3a8a;font-size:16px;margin-bottom:8px}
+.backend-box p{font-size:14px;margin-bottom:8px}
 .about{max-width:1180px;margin:35px auto;background:white;border:2px solid #7c3aed;border-radius:18px;padding:35px 25px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.06)}
 .about img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:4px solid #7c3aed;outline:3px solid #ec4899;outline-offset:4px}
 .about h2{margin:22px 0 12px;font-size:24px}
@@ -84,10 +82,17 @@ footer a{color:#fde68a;text-decoration:none;font-weight:700}
 </div>
 <div class="card-body">
 <p><b>What I Built?</b> A placement website for students and companies. Students can search jobs, check their smart resume score, filter jobs, and apply. Companies can post jobs.</p>
-<p><b>Features:</b> Smart Score Calculator, Search and Filter, Dark Mode, Company Job Post, Apply System</p>
-<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Major Project</span>
+<p><b>Frontend Features:</b> Smart Score Calculator, Search and Filter, Dark Mode, Company Job Post, Apply System</p>
+<div class="backend-box">
+<h4>⚙️ Backend Project - Java + MySQL</h4>
+<p><b>Backend Features:</b> Register Student, Register Company, Post Job, View Jobs, Apply for Job, View Applications</p>
+<p><b>Database:</b> MySQL Database Connected Successfully using JDBC</p>
+</div>
+<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">JDBC</span><span class="tag">Major Project</span>
 <a class="btn btn1" href="https://ganga34.github.io/smart-placement-portal/" target="_blank">View Live Project →</a>
-<a class="code-btn" href="https://github.com/Ganga34/smart-placement-portal" target="_blank">View Code</a>
+<a class="code-btn" href="https://github.com/Ganga34/smart-placement-portal/blob/main/PlacementPortal.java" target="_blank">View Backend Code - Java</a>
+<a class="code-btn" href="https://github.com/Ganga34/smart-placement-portal/blob/main/database.sql" target="_blank">View Database Code - MySQL</a>
+<a class="code-btn" href="https://github.com/Ganga34/smart-placement-portal" target="_blank">View Full Code</a>
 </div>
 </div>
 
@@ -107,7 +112,7 @@ footer a{color:#fde68a;text-decoration:none;font-weight:700}
 
 <div class="card">
 <div class="card-head head3">
-<h3>🛡️ CareerShield</h3>
+<h3>🛡 CareerShield</h3>
 <p>Major Project 3 - Completed ✅</p>
 </div>
 <div class="card-body">
